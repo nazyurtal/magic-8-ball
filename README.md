@@ -1,7 +1,5 @@
 # Magic 8 Ball
 
-Ask a yes-or-no question and tap the 3D ball to reveal one of 20 classic answers.
+A virtual Magic 8 Ball with 20 classic answers in six languages.
 
-- Choose from six languages, including English and Turkish.
-- Review or clear your question and answer history for the current session.
-- Switch between light and dark themes.
+Open `index.html`, type a yes-or-no question and tap the ball. You can review or clear your questions during the session.
