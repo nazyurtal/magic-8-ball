@@ -1,7 +1,17 @@
 # Magic 8 Ball
 
-A virtual Magic 8 Ball with 20 classic answers in six languages.
+Ask a yes-or-no question and get one of 20 classic answers from a 3D Magic 8 Ball.
 
 [Play Magic 8 Ball](https://nazyurtal.github.io/magic-8-ball/)
 
-Open `index.html`, type a yes-or-no question and tap the ball. You can review or clear your questions during the session.
+## How to play
+
+1. Choose one of six languages and switch between light and dark themes.
+2. Type a question, then tap the ball or press **Enter**.
+3. Open the history to revisit earlier answers or clear the list.
+
+History lasts for the current session.
+
+## Run locally
+
+Download the repository and open `index.html` in a browser.
