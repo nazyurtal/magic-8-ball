@@ -15,3 +15,13 @@ History lasts for the current session.
 ## Run locally
 
 Download the repository and open `index.html` in a browser.
+
+## Support
+
+For questions or bug reports, [open an issue](https://github.com/nazyurtal/magic-8-ball/issues). Include your browser and steps to reproduce the problem. See the [contributing guide](CONTRIBUTING.md) before submitting changes.
+
+Maintained by [Naz Yurtal](https://github.com/nazyurtal).
+
+## License
+
+[MIT License](LICENSE)
